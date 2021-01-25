@@ -1,4 +1,4 @@
-# Learning:
+## Learning:
 
 The ICP has bunch of learning material as we started with basics of NLTK.We learned how to load our data and perform data analysis on it. We have also done such tasks that are really interesting. We break the text into sentences and words using tokenization to specifically finout the Frequency Distribution of words in the entire text. So, that we can use it on huge amount of text and get results really quickly to do different analysis on the text. Such that if someone is using such a materialistic word that is not allowed and they are using it much often over an email for instance, then the specific person would be traced for activities to save the enviornment. 
 
