@@ -18,6 +18,7 @@ In this ICP we learnt a lot. Lastly we were working on NLTK but in this ICP ther
 
 
 
+
 ## Description:
 
 A Little Bit about the libraries we used in this ICP
@@ -88,13 +89,21 @@ Understanding libraries was the most challenging part and there were a bunch fix
 
 ## Output Screenshots
 
+lemmatization corrected word output:
+
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/lemmatization%20corrected%20word%20output.PNG)
+
+
+POS tagging output:
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/POS%20tagging%20output.PNG)
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/Named%20Entity%20Recogmtion%20out%20put1.PNG)
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/Named%20Entity%20Recognition%20output2.PNG)
+
+
+Co - Reference resolution output:
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/Parsing%20output.PNG)
 
