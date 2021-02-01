@@ -98,19 +98,25 @@ POS tagging output:
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/POS%20tagging%20output.PNG)
 
+
+Named Entity Recognition output:
+
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/Named%20Entity%20Recogmtion%20out%20put1.PNG)
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/Named%20Entity%20Recognition%20output2.PNG)
 
 
-Co - Reference resolution output:
+Parsing output:
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/Parsing%20output.PNG)
+
+
+Co - reference resolution output:
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/Co%20-%20reference%20resolution%20output1.PNG)
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP2/Documentation/Co%20-%20Reference%20resolution%20output2.PNG)
-# 
+
+
 ## Video Link (YouTue): 
 
-[KDM_ ICP1 demo video](https://www.youtube.com/watch?v=jzIhyTUIccE)
