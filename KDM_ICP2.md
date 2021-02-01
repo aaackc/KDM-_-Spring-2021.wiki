@@ -1,6 +1,6 @@
 ## Learning:
 
-In this ICP we learnt a lot. Lastly we were working on NLTK but in this ICP there were many other toolkits/libraries that are available for python and we did the code for our tasks of the ICP. we learnt nltk, textblob, genism, and spacy. We started our journey in Natural Language Processing. We what Lemmatization, POS Tagging, Named Entity Recognition, Co-reference Resolution, and Parsing is and how we can implement these in python. As we discussed who we can do in java in our class and for the ICP tasks we were supposed to do them with Python as well as we were not allowed to use NLPCore Library.
+In this ICP we learned a lot. Lastly we were working on NLTK but in this ICP there were many other toolkits/libraries that are available for python and we did the code for our tasks of the ICP. we also learned nltk, textblob, genism, and spacy. We started our journey in Natural Language Processing. We explored what Lemmatization, POS Tagging, Named Entity Recognition, Co-reference Resolution, and Parsing are and how we can implement these in python. As we discussed how we can do in java in our class and for the ICP tasks, we were supposed to do them with Python as well as we were not allowed to use NLPCore Library.
 
 
 
