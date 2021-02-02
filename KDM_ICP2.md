@@ -120,3 +120,4 @@ Co - reference resolution output:
 
 ## Video Link (YouTue): 
 
+[KDM_ CIP2 demo video](https://www.youtube.com/watch?v=9fcRRH8-ZcE&t=141s)
