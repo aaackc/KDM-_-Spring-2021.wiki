@@ -10,13 +10,29 @@ In this ICP we learned about PySpark and Spark System in general. We performed d
 
 
 ## Screenshots of Codes
-Triplet Extraction
+Transformation 1:
 
-![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP3/doucmentation/triplet%20extraction%20code.PNG)
-WordNet
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/transformation%202.PNG)
 
-![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP3/doucmentation/WordNet%20Task%20code.PNG)
+Transformation 2:
 
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/transformation%202.PNG)
+
+Transformation 3:
+
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/transformation%203.PNG)
+
+Action 1:
+
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/action%201.PNG)
+
+Action 2:
+
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/action%202.PNG)
+
+Action 3:
+
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/action%203.PNG)
 
 
 ## Description:
