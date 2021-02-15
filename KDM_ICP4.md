@@ -68,15 +68,30 @@ Transforming the Dataset to a form where we can easily apply actions on it from 
 
 ## Output Screenshots
 
-Triplet Extraction output:
+Transformation 1:
 
-![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP3/doucmentation/triplet%20extraction%20output.PNG)
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/transformation%201%20code%20and%20output.PNG)
 
+Transformation 2:
 
-WordNet output:
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/transformation%202%20output.PNG)
 
-![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP3/doucmentation/WordNet%20Task%20output.PNG)
+Transformation 3:
+
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/transformation%203%20output.PNG)
+
+Action 1:
+
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/action%201%20output.PNG)
+
+Action 2:
+
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/action%202%20output.PNG)
+
+Action 3:
+
+![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP4/documentation/action%203%20output.PNG)
+
 
 ## Video Link (YouTue): 
 
-[KDM_ICP3](https://www.youtube.com/watch?v=YSPD63iLjf4&t=1s)
