@@ -72,5 +72,4 @@ Instructions were pretty much clear as the challenge was to analyze and compare 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%20composition%203.PNG)
 
 
-## Video Link (YouTue): 
 
