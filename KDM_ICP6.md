@@ -35,7 +35,8 @@ Reducing the number of topics and words resulted in greater separation of topic 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/hyperparameters%202.PNG)
 
 Analysis:
-The pyLDAvis library is incredibly effective at conveying the trends between words and the topic distribution among documents in the corpus. I'd like to further adjust the parameters for this code and see what other topics I can generate. Since I was pleased with the results after lowering `no_above`, I might try increasing the number of topics. I would guess that more, distinct topics would arise as a result.
+
+The pyLDAvis library is incredibly effective at conveying the trends between words and the topic distribution among documents in the corpus. We'd like to further adjust the parameters for this code and see what other topics we can generate. Since we was pleased with the results after lowering `no_above`, we might try increasing the number of topics. We would guess that more, distinct topics would arise as a result.
 
 
 ## Challenges:
