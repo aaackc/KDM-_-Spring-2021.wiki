@@ -56,26 +56,28 @@ Instructions were pretty much clear as the challenge was to analyze and compare 
 
 ## Output Screenshots
 
+Using pyLDAvis, we can observe the most prominent words within each topic. We can also visualize how distinct each topic is from the others.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/multidimensional%20scaling%20map.PNG)
-
+These bubbles represent the distinct topics created by LDA. Well, their distinction may be suspect... take a look at topics 2 and 3 - they basically overlap! Topics 1, 3 and 6, 7 are clearly separate. We can click on each topic bubble to look closer at their words.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/top%2030%20most%20salient%20terms.PNG)
-
+Here are the most prevalent words in all of the reviews, after passing through the filtering process.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/overall%20output.PNG)
-
+Here is the overall ouput.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%201.PNG)
-
+Topic 1 appears to be more "tablet" based
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%202.PNG)
-
+Topic 2 appears to be more "alexa" based
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%203.PNG)
-
+Topic 3 appears to be more "kindl" based
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%204.PNG)
-
+Topic 4 appears to be more "battery" based
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%205.PNG)
-
+Topic 5 appears to be more "app" based
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%206.PNG)
-
+Topic 6 appears to be more "model" based
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%207.PNG)
-
+Topic 7 appears to be more "meet" based
+**Topics Composition:**
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%20composition%201.PNG)
 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/topic%20composition%202.PNG)
