@@ -7,23 +7,23 @@ In this ICP we learned the following topics.
 
 
 ## Screenshots of Codes
-
+We need to perform the initial cleaning of the data to lowercase all the letters and to remove commas from the text.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/initial%20cleaning.PNG)
-
+Now, we have to remove stop words that does not mean to us.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/defining%20and%20removing%20stop%20words.PNG)
-
+We are performing stemming in this step.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/stemming.PNG)
-
+After stemming we have clearn reviews we need to check them by printing, that's what we did here.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/printing%20clean%20reviews%20and%20time%20to%20clean%20data.PNG)
-
+We are applying an unsupervised Machine Learning Algorithm on our data, algorithm named as Latent Dirichlet Allocaion.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/Latent%20Dirichlet%20Allocation.PNG)
-
+Now, we need to save the model and we save it in gensim file format.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/Saving%20and%20Printing%20the%20Model.PNG)
-
+coherence is performance matric we find here.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/coherence%20computation.PNG)
-
+We are computing the similarity of review topic below.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/similarity%20of%20first%20review%20with%20topics.PNG)
-
+After, all the hectic process we are able to Visualize our topics with code below.
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/Topic%20Visualization.PNG)
 
 ## Description:
@@ -36,12 +36,13 @@ Reducing the number of topics and words resulted in greater separation of topic 
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/hyperparameters%202.PNG)
 
 **Coherence of iterations**
+1st iteration result
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/cs1.PNG)
-
+2nd iteration result
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/cs2.PNG)
-
+3rd iteration result
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/cs3.PNG)
-
+4th iteration result
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP6/documentation/cs4.PNG)
 
 Analysis:
