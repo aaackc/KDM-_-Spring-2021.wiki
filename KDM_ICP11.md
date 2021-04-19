@@ -30,10 +30,12 @@ The MNIST database was constructed from NIST's Special Database 3 and Special Da
 The MNIST training set is composed of 30,000 patterns from SD-3 and 30,000 patterns from SD-1. Our test set was composed of 5,000 patterns from SD-3 and 5,000 patterns from SD-1. The 60,000 pattern training set contained examples from approximately 250 writers. We made sure that the sets of writers of the training set and test set were disjoint.
 
 SD-1 contains 58,527 digit images written by 500 different writers. In contrast to SD-3, where blocks of data from each writer appeared in sequence, the data in SD-1 is scrambled. Writer identities for SD-1 is available and we used this information to unscramble the writers. We then split SD-1 in two: characters written by the first 250 writers went into our new training set. The remaining 250 writers were placed in our test set. Thus we had two sets with nearly 30,000 examples each. The new training set was completed with enough examples from SD-3, starting at pattern # 0, to make a full set of 60,000 training patterns. Similarly, the new test set was completed with SD-3 examples starting at pattern # 35,000 to make a full set with 60,000 test patterns. Only a subset of 10,000 test images (5,000 from SD-1 and 5,000 from SD-3) is available on this site. The full 60,000 sample training set is available.
+
 **Hyperparameters**
 Activation Function: Relu (Recti linear Unit)
 `reduce our input from 784 -> 512 -> 256 -> 128 -> 64 (encoder path), then expand it back up 64 -> 128 -> 256 -> 512 -> 784(decoder path).`
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP11/documentaion/01%20loading%20mnist%20dataset.PNG)
+
 **Model Evaluation**
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP11/documentaion/01%20training%20dataset.PNG)
 **Prediction**
@@ -45,6 +47,7 @@ Activation Function: Softmax
 filter_size = 3
 pool_size = 2
 Dense Layers = 10`
+
 **Model Evaluation**
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP11/documentaion/02%20training%20dataset.PNG)
 **Prediction**
@@ -56,6 +59,7 @@ Using CNN we got an accuracy of about 97% on this dataset of MNIST Digit Classif
 **Dataset Description**
 This is a dataset of 60,000 28x28 grayscale images of 10 fashion categories, along with a test set of 10,000 images. This dataset can be used as a drop-in replacement for MNIST. The class labels are:
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP11/documentaion/fashion_mnist.png)
+
 Returns
 
 * Tuple of Numpy arrays: `(x_train, y_train), (x_test, y_test)`.
@@ -66,6 +70,7 @@ Returns
 Activation Function: Relu (Recti linear Unit)
 `reduce our input from 784 -> 512 -> 256 -> 128 -> 64 (encoder path), then expand it back up 64 -> 128 -> 256 -> 512 -> 784(decoder path).`
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP11/documentaion/loading%20fashion_mnist%20dataset.PNG)
+
 **Model Evaluation**
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP11/documentaion/03%20training%20dataset.PNG)
 **Prediction**
@@ -77,6 +82,7 @@ Activation Function: Softmax
 filter_size = 3
 pool_size = 2
 Dense Layers = 10`
+
 **Model Evaluation**
 ![](https://github.com/aaackc/KDM-_-Spring-2021/blob/master/KDM_ICP11/documentaion/04%20training%20dataset.PNG)
 **Prediction**
